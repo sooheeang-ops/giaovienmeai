@@ -1,0 +1,59 @@
+.min-h-screen.flex.flex-col.bg-slate-50 {
+  background-color: #f5f8ff !important;
+  background-image:
+    radial-gradient(ellipse at 12% 18%, rgba(83, 125, 255, 0.15), transparent 31%),
+    radial-gradient(ellipse at 88% 34%, rgba(37, 190, 184, 0.13), transparent 28%),
+    radial-gradient(ellipse at 50% 76%, rgba(154, 119, 255, 0.1), transparent 33%),
+    linear-gradient(rgba(46, 75, 137, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(46, 75, 137, 0.035) 1px, transparent 1px) !important;
+  background-size: auto, auto, auto, 64px 64px, 64px 64px !important;
+  background-attachment: fixed !important;
+}
+
+main > section#trang-chu {
+  background-color: #081024 !important;
+  background-image:
+    radial-gradient(ellipse at 16% 12%, rgba(45, 99, 230, 0.46), transparent 38%),
+    radial-gradient(ellipse at 84% 24%, rgba(20, 184, 166, 0.28), transparent 34%),
+    radial-gradient(ellipse at 68% 100%, rgba(47, 74, 173, 0.32), transparent 42%),
+    linear-gradient(135deg, #071124 0%, #0c1e43 54%, #0a2b3c 100%) !important;
+}
+
+main > section#cong-cu-ai,
+main > section#gioi-thieu {
+  background-color: rgba(248, 250, 255, 0.78) !important;
+  backdrop-filter: blur(8px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main > section#cong-cu-ai,
+  main > section#gioi-thieu {
+    backdrop-filter: none;
+  }
+}
+
+header .text-blue-600 {
+  text-shadow:
+    0 1px 0 #d9e7ff,
+    0 2px 0 #aac6ff,
+    0 3px 0 #82a2ed,
+    0 4px 0 #5c7fce,
+    0 8px 12px rgba(25, 60, 130, 0.26);
+}
+
+main > section#trang-chu h1 > span:first-child {
+  -webkit-text-stroke: 0.6px rgba(255, 255, 255, 0.18);
+  filter:
+    drop-shadow(0 2px 0 rgba(126, 161, 255, 0.85))
+    drop-shadow(0 5px 0 rgba(55, 87, 163, 0.85))
+    drop-shadow(0 9px 0 rgba(24, 43, 99, 0.75))
+    drop-shadow(0 16px 18px rgba(0, 0, 0, 0.38));
+}
+
+main > section#cong-cu-ai h2,
+main > section#gioi-thieu h2 {
+  text-shadow:
+    0 1px 0 #fff,
+    0 2px 0 rgba(31, 59, 109, 0.08),
+    0 5px 10px rgba(27, 65, 136, 0.1);
+}
